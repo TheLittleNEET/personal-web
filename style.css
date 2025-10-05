@@ -15,8 +15,14 @@ header {
 }
 
 .navigation {
+  display: flex;
   background-color: aqua;
-  width: 50%;
+  width: 50%
+}
+
+.navigation ul {
+  list-style-type: none;
+  background-color: #f4d03f;
 }
 
 main {
